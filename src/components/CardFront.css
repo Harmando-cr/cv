@@ -1,0 +1,439 @@
+.card-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  filter: drop-shadow(0 0 20px rgba(180, 150, 80, 0.5));
+}
+
+.card-border {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    #c9a227 0%,
+    #8b6914 15%,
+    #c9a227 30%,
+    #a68523 50%,
+    #c9a227 70%,
+    #8b6914 85%,
+    #c9a227 100%
+  );
+  clip-path: polygon(
+    /* Esquina superior izquierda - curva suave */
+    0% 4%,
+    0.5% 2%,
+    1.5% 1%,
+    3% 0.5%,
+    5% 0%,
+    /* Borde superior recto */
+    95% 0%,
+    /* Esquina superior derecha - curva suave */
+    97% 0.5%,
+    98.5% 1%,
+    99.5% 2%,
+    100% 4%,
+    /* Borde derecho */
+    100% 89%,
+    /* Parte inferior decorativa */
+    98.5% 91.5%,
+    96% 93.5%,
+    89% 95.5%,
+    76% 97.5%,
+    61% 99%,
+    50% 100%,
+    39% 99%,
+    24% 97.5%,
+    11% 95.5%,
+    4% 93.5%,
+    1.5% 91.5%,
+    0% 89%
+  );
+  z-index: 1;
+}
+
+.card-front {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  background: url('/images/card-background2.png') center center / cover no-repeat;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  clip-path: polygon(
+    /* Esquina superior izquierda - curva suave */
+    0% 4.2%,
+    0.5% 2.2%,
+    1.5% 1.2%,
+    3% 0.7%,
+    5% 0.2%,
+    /* Borde superior recto */
+    95% 0.2%,
+    /* Esquina superior derecha - curva suave */
+    97% 0.7%,
+    98.5% 1.2%,
+    99.5% 2.2%,
+    100% 4.2%,
+    /* Borde derecho */
+    100% 89%,
+    /* Parte inferior decorativa */
+    98.5% 91.5%,
+    96% 93.5%,
+    89% 95.5%,
+    76% 97.5%,
+    61% 99%,
+    50% 100%,
+    39% 99%,
+    24% 97.5%,
+    11% 95.5%,
+    4% 93.5%,
+    1.5% 91.5%,
+    0% 89%
+  );
+  z-index: 2;
+}
+
+
+
+.card-header {
+  display: flex;
+  padding: 15px 18px;
+  position: relative;
+  z-index: 5;
+}
+
+.rating-position {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rating {
+  font-size: 58px;
+  font-weight: bold;
+  color: #c9a227;
+  line-height: 1;
+  text-shadow:
+    2px 2px 4px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(180, 150, 80, 0.5);
+}
+
+.position {
+  font-size: 24px;
+  font-weight: bold;
+  color: #c9a227;
+  letter-spacing: 3px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.card-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 12px;
+  margin-top: 10px;
+}
+
+.badge {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #c9a227 0%, #8b6914 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #1a1a2e;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.photo-section {
+  flex: 1;
+  position: relative;
+}
+
+.card-bottom {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.4) 15%,
+    rgba(0, 0, 0, 0.6) 40%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+  margin: 0;
+  padding-bottom: 10px;
+  position: relative;
+  z-index: 5;
+}
+
+.card-info {
+  background: transparent;
+  padding: 15px 20px 5px 20px;
+  position: relative;
+}
+
+.player-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.name {
+  font-family: "Oswald", "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.stats-section {
+  padding: 5px 15px;
+  position: relative;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 10px 12px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: transparent;
+  border: none;
+  color: white;
+}
+
+.stat-item:hover {
+  background: rgba(180, 150, 80, 0.2);
+  transform: scale(1.1);
+  box-shadow: 0 0 15px var(--stat-color, rgba(180, 150, 80, 0.5));
+}
+
+.stat-label {
+  font-size: 12px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.stat-value {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 15px 12px;
+  position: relative;
+}
+
+.footer-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.footer-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}
+
+.flag-img {
+  height: 28px;
+  width: auto;
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  display: block;
+}
+
+.company-logo {
+  height: 32px;
+  width: auto;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
+  display: block;
+}
+
+/* Holographic effect - rainbow gradient layer */
+.card-holographic-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: conic-gradient(
+    from calc(var(--mouse-angle, 0deg)),
+    rgba(255, 0, 100, 0.15),
+    rgba(255, 127, 0, 0.12),
+    rgba(255, 255, 0, 0.12),
+    rgba(0, 255, 100, 0.12),
+    rgba(0, 200, 255, 0.15),
+    rgba(100, 0, 255, 0.12),
+    rgba(200, 0, 255, 0.12),
+    rgba(255, 0, 100, 0.15)
+  );
+  opacity: calc(var(--holo-intensity, 0.3) * 0.7);
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+  z-index: 12;
+  clip-path: inherit;
+  filter: blur(15px);
+  transition: opacity 0.15s ease;
+}
+
+/* Holographic shimmer lines */
+.card-front::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    linear-gradient(
+      calc(var(--mouse-angle, 45deg)),
+      transparent 0%,
+      rgba(255, 0, 150, 0.08) 15%,
+      rgba(0, 255, 255, 0.12) 30%,
+      rgba(255, 255, 0, 0.08) 45%,
+      rgba(0, 200, 255, 0.12) 60%,
+      rgba(255, 0, 200, 0.08) 75%,
+      transparent 100%
+    ),
+    repeating-linear-gradient(
+      calc(var(--mouse-angle, 45deg) + 90deg),
+      transparent 0px,
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 2px
+    );
+  opacity: var(--holo-intensity, 0.4);
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  z-index: 13;
+  clip-path: inherit;
+  transition: opacity 0.15s ease;
+}
+
+/* Specular highlight that follows mouse */
+.card-specular {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: calc(var(--mouse-y, 50%) - 100%);
+  left: calc(var(--mouse-x, 50%) - 100%);
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0.2) 20%,
+    rgba(255, 255, 255, 0.05) 40%,
+    transparent 60%
+  );
+  pointer-events: none;
+  z-index: 14;
+  opacity: var(--specular-intensity, 0);
+  transition: opacity 0.2s ease;
+  mix-blend-mode: overlay;
+}
+
+/* Edge light effect */
+.card-wrapper.hovered .card-border {
+  box-shadow:
+    inset 0 0 20px rgba(255, 255, 255, 0.1),
+    0 0 30px rgba(201, 162, 39, 0.4);
+}
+
+/* Shine animation - responds to mouse on hover, auto-animates otherwise */
+.card-shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    calc(var(--mouse-angle, 45deg) + 45deg),
+    transparent 0%,
+    transparent 35%,
+    rgba(255, 255, 255, 0.03) 42%,
+    rgba(255, 255, 255, 0.12) 50%,
+    rgba(255, 255, 255, 0.03) 58%,
+    transparent 65%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 15;
+  clip-path: inherit;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+/* Auto animate when not hovered */
+.card-wrapper:not(.hovered) .card-shine {
+  top: -100%;
+  left: -100%;
+  width: 300%;
+  height: 300%;
+  animation: shine 5s ease-in-out infinite;
+  opacity: 0.4;
+}
+
+/* Brighter shine on hover */
+.card-wrapper.hovered .card-shine {
+  opacity: 0.9;
+}
+
+@keyframes shine {
+  0%, 100% {
+    transform: translateX(-30%) translateY(-30%) rotate(45deg);
+  }
+  50% {
+    transform: translateX(30%) translateY(30%) rotate(45deg);
+  }
+}
+
+/* Reveal glow animation */
+@keyframes revealGlow {
+  0% {
+    filter: drop-shadow(0 0 0px rgba(201, 162, 39, 0));
+  }
+  30% {
+    filter: drop-shadow(0 0 80px rgba(201, 162, 39, 1));
+  }
+  60% {
+    filter: drop-shadow(0 0 40px rgba(201, 162, 39, 0.8));
+  }
+  100% {
+    filter: drop-shadow(0 0 20px rgba(180, 150, 80, 0.5));
+  }
+}
+
+.card-wrapper.revealing {
+  animation: revealGlow 1.5s ease-out forwards;
+}

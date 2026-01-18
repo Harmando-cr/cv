@@ -1,0 +1,327 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Sidebar styles */
+.sidebar {
+  width: 380px;
+  height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #0f172a 0%,
+    #1e1b4b 50%,
+    #1e3a8a 100%
+  );
+  border-right: 3px solid;
+  border-image: linear-gradient(
+    180deg,
+    #c9a227 0%,
+    #8b6914 50%,
+    #c9a227 100%
+  ) 1;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  transform: translateX(0);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.closed {
+  transform: translateX(-330px);
+}
+
+.sidebar.closed .sidebar-content {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.sidebar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(180, 150, 80, 0.1) 0%,
+    transparent 50%
+  );
+  pointer-events: none;
+}
+
+/* Sidebar toggle button */
+.sidebar-toggle {
+  position: absolute;
+  top: 50%;
+  right: -18px;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #c9a227 0%, #8b6914 100%);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 101;
+  box-shadow: 0 4px 15px rgba(180, 150, 80, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+.sidebar-toggle:hover {
+  box-shadow: 0 6px 20px rgba(180, 150, 80, 0.5);
+}
+
+.toggle-icon {
+  font-size: 14px;
+  color: #1a1a2e;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.toggle-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.sidebar-content {
+  padding: 40px 30px;
+  position: relative;
+  z-index: 1;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Sidebar header with title and language toggle */
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(180, 150, 80, 0.3);
+  gap: 15px;
+}
+
+.sidebar-title {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #c9a227;
+  text-shadow: 0 0 20px rgba(180, 150, 80, 0.5);
+  margin: 0;
+  padding: 0;
+  border: none;
+  flex: 1;
+}
+
+/* Language toggle */
+.lang-toggle {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(180, 150, 80, 0.3);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.lang-toggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(180, 150, 80, 0.5);
+}
+
+.lang-toggle span {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  transition: color 0.3s ease;
+}
+
+.lang-toggle span.active {
+  color: #c9a227;
+  font-weight: 600;
+}
+
+.lang-divider {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.sidebar-section {
+  margin-bottom: 25px;
+}
+
+.sidebar-subtitle {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #c9a227;
+  margin-bottom: 12px;
+}
+
+.sidebar-section p {
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 12px;
+}
+
+.sidebar-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Scene container */
+.scene-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+/* Custom scrollbar for sidebar content */
+.sidebar-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-content::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-content::-webkit-scrollbar-thumb {
+  background: rgba(180, 150, 80, 0.3);
+  border-radius: 3px;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 150, 80, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .sidebar {
+    width: 320px;
+  }
+
+  .sidebar.closed {
+    transform: translateX(-270px);
+  }
+
+  .sidebar-content {
+    padding: 30px 20px;
+  }
+
+  .sidebar-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    max-height: 50vh;
+    border-right: none;
+    border-bottom: 3px solid;
+    border-image: linear-gradient(
+      90deg,
+      #c9a227 0%,
+      #8b6914 50%,
+      #c9a227 100%
+    ) 1;
+    transform: translateY(0);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .sidebar.closed {
+    transform: translateY(-85%);
+  }
+
+  .sidebar-toggle {
+    right: 50%;
+    top: auto;
+    bottom: -18px;
+    transform: translateX(50%);
+  }
+
+  .toggle-icon {
+    transform: rotate(-90deg);
+  }
+
+  .toggle-icon.rotated {
+    transform: rotate(90deg);
+  }
+
+  .scene-container {
+    width: 100%;
+    height: 100vh;
+  }
+}
+
+.instructions {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 10;
+}
+
+.instructions p {
+  color: rgba(255, 255, 255, 0.6);
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 10px 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.attribution {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  z-index: 10;
+}
+
+.attribution span {
+  color: rgba(255, 255, 255, 0.3);
+  font-family: "Arial", sans-serif;
+  font-size: 11px;
+}
+
+/* Three.js Html wrapper - transparent background */
+.html-wrapper,
+.html-wrapper > div {
+  background: transparent !important;
+}

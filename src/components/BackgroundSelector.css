@@ -1,0 +1,124 @@
+.bg-selector {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+}
+
+.bg-selector-toggle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c9a227 0%, #8b6914 100%);
+  border: 2px solid rgba(201, 162, 39, 0.5);
+  cursor: pointer;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(180, 150, 80, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bg-selector-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 25px rgba(180, 150, 80, 0.6);
+}
+
+.bg-selector-menu {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  padding: 12px 15px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(180, 150, 80, 0.3);
+  animation: fadeInUp 0.25s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.bg-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.bg-option:hover {
+  border-color: rgba(180, 150, 80, 0.5);
+  background: rgba(180, 150, 80, 0.1);
+}
+
+.bg-option.active {
+  border-color: #c9a227;
+  background: rgba(180, 150, 80, 0.15);
+}
+
+.bg-preview {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: var(--preview-gradient);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.bg-name {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.8);
+  white-space: nowrap;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .bg-selector {
+    bottom: 15px;
+  }
+
+  .bg-selector-toggle {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+  }
+
+  .bg-selector-menu {
+    gap: 5px;
+    padding: 10px 12px;
+  }
+
+  .bg-option {
+    padding: 6px;
+  }
+
+  .bg-preview {
+    width: 30px;
+    height: 30px;
+  }
+
+  .bg-name {
+    font-size: 9px;
+  }
+}

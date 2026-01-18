@@ -1,0 +1,95 @@
+{
+  "sidebar": {
+    "title": "About this project",
+    "intro": "This project was born from combining my profession with two of my hobbies: video games and football. I wanted to reimagine my CV as a FIFA TOTY card.",
+    "statsNote": {
+      "title": "A note on the stats",
+      "text": "The numbers you'll see in the skills are symbolic. While they reflect my experience with these tools, they are not meant to be an absolute measure of ability, but rather a creative way to list the technologies I've worked with and built experience in."
+    },
+    "philosophy": {
+      "title": "My philosophy",
+      "text1": "I have several years of experience working with multiple teams and diverse companies, which has led me to appreciate a good work environment as much as the technology used and the problem to solve. Working in a team means proposing and listening, learning and teaching.",
+      "text2": "I am a responsible developer who values teamwork, humility, and continuous learning. I am passionate about getting involved in purposeful projects, those that truly solve problems or improve processes."
+    },
+    "values": {
+      "title": "Values",
+      "text": "For me, transparency, balance, and honesty are very important. I am convinced that a united team and a pleasant work environment are as important for success as the technology being built."
+    }
+  },
+  "card": {
+    "careerHistory": "Career History",
+    "years": "years",
+    "clickToReturn": "Click to return",
+    "linkedinProfile": "LinkedIn Profile",
+    "email": "Email",
+    "phone": "Phone",
+    "education": "Education",
+    "university": "University"
+  },
+  "profile": {
+    "summary": "Experienced Computer Engineer with 7+ years in web development, skilled in both frontend and backend using JavaScript, React, and Node.js. Passionate about learning and innovation, I thrive in collaborative environments and I am dedicated to creating effective solutions and improving team dynamics.",
+    "degree": "Computer Engineer",
+    "stats": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Database",
+      "devops": "DevOps",
+      "tools": "Tools & Libraries",
+      "leadership": "Leadership"
+    },
+    "roles": {
+      "softwareEngineer": "Software Engineer",
+      "techLead": "Tech Lead",
+      "leadEngineer": "Lead Engineer",
+      "backendDeveloper": "Backend Developer",
+      "fullstackDeveloper": "Full-Stack Developer"
+    },
+    "experience": {
+      "scale": {
+        "details": [
+          "Connection of the main app to Datadog to obtain RUM events, and creation of an error dashboard. Creation of monitors and alerts for endpoints.",
+          "Worked on the operator app, adding features, solving bugs, showing metrics, and refactoring code for the correct use of React Query, React hooks, Formik, and Scale design system.",
+          "Key improvements to the inference table by integrating a JSON-formatted component for complex data display and adding filters for better information retrieval.",
+          "Led UI updates and functionality enhancements for the CQR audit tool, significantly improving user experience and efficiency.",
+          "Helped in the creation of a catalog explorer app, adding data filtering and columns in tables, and improving the UI/UX."
+        ]
+      },
+      "zenviaTechLead": {
+        "details": [
+          "Assisting in the migration of systems to Salesforce.",
+          "Lead the 5-member billing team in feature planning, task estimation and project delivery."
+        ]
+      },
+      "zenviaSoftware": {
+        "details": [
+          "Improvement of internal billing system, automating customer payment and invoice generation through cron jobs."
+        ]
+      },
+      "rappiLead": {
+        "details": [
+          "Project lead for commerce support and operator support, worked with Scrum methodology, project planning, task estimation.",
+          "Whatsapp chatbot integration for support routing."
+        ]
+      },
+      "rappiBackend": {
+        "details": [
+          "Dynamically display support options to operators based on order status.",
+          "Tool creation for increased customer satisfaction."
+        ]
+      },
+      "teravision": {
+        "details": [
+          "Full Stack developer on software factory, working on web apps on AngularJS, PHP, React and Node."
+        ]
+      },
+      "lorebi": {
+        "details": [
+          "Full Stack developer working on wifi portal captive startup with segmentation target ads.",
+          "Create a wifi Portal Captive with iptables firewall linux, authentication server external to local source, redirection to AWS through nginx web server and PHP.",
+          "Web App to see and modify configuration files in the linux server without physical access."
+        ]
+      }
+    }
+  },
+  "attribution": "Built with Three.js + React"
+}

@@ -1,0 +1,95 @@
+{
+  "sidebar": {
+    "title": "Sobre este proyecto",
+    "intro": "Este proyecto nace de combinar mi profesión con dos de mis aficiones: los videojuegos y el fútbol. He querido reimaginar mi CV como una carta TOTY de FIFA.",
+    "statsNote": {
+      "title": "Nota sobre las estadísticas",
+      "text": "Los números que verás en las habilidades son simbólicos. Aunque reflejan mi trayectoria con estas herramientas, no pretenden ser una métrica absoluta de capacidad, sino una forma creativa de listar las tecnologías con las que he trabajado y construido experiencia."
+    },
+    "philosophy": {
+      "title": "Mi filosofía",
+      "text1": "Tengo varios años de experiencia, trabajando con múltiples equipos y diversas compañías, lo que me ha llevado a apreciar un buen ambiente de trabajo tanto como la tecnología usada y el problema a resolver. Trabajar en equipo significa proponer y escuchar, aprender y enseñar.",
+      "text2": "Soy un desarrollador responsable a quien le gusta el trabajo en equipo, la humildad y el aprendizaje continuo. Me apasiona involucrarme en proyectos con propósito, aquellos que realmente resuelven problemas o mejoran procesos."
+    },
+    "values": {
+      "title": "Valores",
+      "text": "Para mí, la transparencia, el balance y la honestidad son muy importantes. Estoy convencido de que un equipo unido y un ambiente de trabajo ameno son tan importantes para el éxito como la tecnología que se construye."
+    }
+  },
+  "card": {
+    "careerHistory": "Historial de Carrera",
+    "years": "años",
+    "clickToReturn": "Click para volver",
+    "linkedinProfile": "Perfil de LinkedIn",
+    "email": "Email",
+    "phone": "Teléfono",
+    "education": "Educación",
+    "university": "Universidad"
+  },
+  "profile": {
+    "summary": "Ingeniero en Computación con más de 7 años de experiencia en desarrollo web, especializado tanto en frontend como backend usando JavaScript, React y Node.js. Apasionado por el aprendizaje y la innovación, prospero en ambientes colaborativos y me dedico a crear soluciones efectivas y mejorar la dinámica de equipo.",
+    "degree": "Ingeniero en Computación",
+    "stats": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Base de Datos",
+      "devops": "DevOps",
+      "tools": "Herramientas y Librerías",
+      "leadership": "Liderazgo"
+    },
+    "roles": {
+      "softwareEngineer": "Ingeniero de Software",
+      "techLead": "Líder Técnico",
+      "leadEngineer": "Ingeniero Líder",
+      "backendDeveloper": "Desarrollador Backend",
+      "fullstackDeveloper": "Desarrollador Full-Stack"
+    },
+    "experience": {
+      "scale": {
+        "details": [
+          "Conexión de la aplicación principal a Datadog para obtener eventos RUM, y creación de un dashboard de errores. Creación de monitores y alertas para endpoints.",
+          "Trabajé en la aplicación del operador, añadiendo funcionalidades, resolviendo bugs, mostrando métricas, y refactorizando código para el uso correcto de React Query, React hooks, Formik, y el sistema de diseño de Scale.",
+          "Mejoras clave en la tabla de inferencia integrando un componente con formato JSON para mostrar datos complejos y añadiendo filtros para mejor recuperación de información.",
+          "Lideré actualizaciones de UI y mejoras de funcionalidad para la herramienta de auditoría CQR, mejorando significativamente la experiencia de usuario y eficiencia.",
+          "Ayudé en la creación de una aplicación de explorador de catálogo, añadiendo filtrado de datos y columnas en tablas, y mejorando la UI/UX."
+        ]
+      },
+      "zenviaTechLead": {
+        "details": [
+          "Asistencia en la migración de sistemas a Salesforce.",
+          "Lideré el equipo de facturación de 5 miembros en planificación de funcionalidades, estimación de tareas y entrega de proyectos."
+        ]
+      },
+      "zenviaSoftware": {
+        "details": [
+          "Mejora del sistema interno de facturación, automatizando pagos de clientes y generación de facturas mediante cron jobs."
+        ]
+      },
+      "rappiLead": {
+        "details": [
+          "Líder de proyecto para soporte de comercio y soporte de operadores, trabajé con metodología Scrum, planificación de proyectos, estimación de tareas.",
+          "Integración de chatbot de Whatsapp para enrutamiento de soporte."
+        ]
+      },
+      "rappiBackend": {
+        "details": [
+          "Mostrar dinámicamente opciones de soporte a operadores basándose en el estado del pedido.",
+          "Creación de herramientas para aumentar la satisfacción del cliente."
+        ]
+      },
+      "teravision": {
+        "details": [
+          "Desarrollador Full Stack en fábrica de software, trabajando en aplicaciones web con AngularJS, PHP, React y Node."
+        ]
+      },
+      "lorebi": {
+        "details": [
+          "Desarrollador Full Stack trabajando en startup de portal cautivo wifi con segmentación de anuncios.",
+          "Creé un Portal Cautivo wifi con firewall iptables en linux, servidor de autenticación externo a la fuente local, redirección a AWS mediante servidor web nginx y PHP.",
+          "Aplicación web para ver y modificar archivos de configuración en el servidor linux sin acceso físico."
+        ]
+      }
+    }
+  },
+  "attribution": "Creado con Three.js + React"
+}
